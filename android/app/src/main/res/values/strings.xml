@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Tracify needs accessibility permissions to block apps when you exceed your daily limits or activate Pomodoro mode.</string>
+</resources>

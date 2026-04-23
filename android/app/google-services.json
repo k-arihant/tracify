@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81078982885",
+    "project_id": "tracify-49e34",
+    "storage_bucket": "tracify-49e34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81078982885:android:b7862bce92521f7e245c0c",
+        "android_client_info": {
+          "package_name": "com.example.tracify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC87pundwqyVm00lRRlhQwuuOuJaiavtW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
